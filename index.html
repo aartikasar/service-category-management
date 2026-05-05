@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Category Management</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Category Management</h1>
+
+    <!-- Form -->
+    <div class="form">
+        <input type="text" id="name" placeholder="Enter Category Name">
+
+        <select id="type">
+            <option value="Vehicle">🚗 Vehicle</option>
+            <option value="Electronics">💻 Electronics</option>
+            <option value="Appliance">🏠 Appliance</option>
+        </select>
+
+        <button onclick="addCategory()">Add</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search category..." onkeyup="filterCategories()">
+
+    <h2>Categories</h2>
+
+    <!-- Loader -->
+    <div id="loader" class="loader">Loading...</div>
+
+    <!-- List -->
+    <div id="list" class="card-container"></div>
+
+</div>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
